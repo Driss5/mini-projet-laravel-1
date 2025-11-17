@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    height: 6000px;
+}
+.navbar-container {
+    width: 100%;
+    height: 100px;
+    background-color: #333;
+    position: fixed;
+}
+.logo {
+    font-weight: bold;
+    font-size: x-large;
+    color: white;
+}
+.navbar-content {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.link-login {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-right: 2px solid;
+    padding: 0 8px;
+}
+.link-register {
+    color: white;
+    text-decoration: none;
+    margin-left: 8px;
+    font-weight: bold;
+}
+.space-1 {
+    height: 100px;
+}
+.filter-section {
+    width: 200px;
+    height: 100vh;
+    background-color: beige;
+    position: fixed;
+}
+.filter-header p {
+    font-size: xx-large;
+    font-weight: bold;
+    padding: 25px;
+}
+.filter-content {
+    padding: 0 22px;
+}
+.filter-content button {
+    padding: 8px 12px;
+    border: none;
+    background: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 12px;
+    margin-left: -14px;
+    cursor: pointer;
+}
+.filter-category {
+    display: flex;
+    gap: 12px;
+}
+.filter-category p {
+    font-weight: bold;
+    font-size: large;
+}
+.content-section {
+    padding-left: 215px;
+    padding-top: 20px;
+}
+.search-bar-section {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+.search-bar-section button {
+    padding: 8px 12px;
+    border: none;
+    background: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.search-bar-section input {
+    width: 400px;
+    padding: 8px;
+    border: 2px solid black;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+.voyage-header p {
+    padding: 22px 32px;
+    font-weight: bold;
+    font-size: x-large;
+}
+.voyage-image {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: auto;
+    padding: 8px 0;
+}
+.voyage-image img {
+    border-radius: 8px;
+}
+.voyage-card {
+    width: 350px;
+    height: 350px;
+    background: cadetblue;
+    border-radius: 7px;
+}
+.voyage-info h3 {
+    padding: 7px 25px;
+}
+.voyage-info p {
+    text-align: center;
+    padding: 5px 30px;
+}
+.voyage-action {
+    text-align: center;
+    padding-top: 10px;
+}
+.voyage-action button {
+    padding: 8px 12px;
+    border: none;
+    background: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.voyage-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
